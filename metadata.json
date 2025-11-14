@@ -1,0 +1,7 @@
+{
+  "name": "FinSage",
+  "description": "FinSage is an autonomous AI financial coach for the gig economy. It provides real-time financial awareness, predictive intelligence, and proactive advice through a natural, conversational voice to help users manage financial volatility.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
